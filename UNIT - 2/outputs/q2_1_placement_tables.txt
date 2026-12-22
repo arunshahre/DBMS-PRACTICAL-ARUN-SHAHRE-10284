@@ -1,0 +1,3 @@
+roll_no     | student    | company_name  | role_title          | status      | round_no | result
+------------+------------+---------------+---------------------+-------------+----------+--------
+RU-25-10435 | D. Abhijay | TechNova Labs | Data Analyst Intern | Shortlisted | 1        | Pending

@@ -1,0 +1,4 @@
+- vw_issued_books created and returns active issued books.
+- EXPLAIN before/after idx_book_title captured.
+- UNION/INTERSECT/EXCEPT executed cleanly.
+- COMMIT persisted issue of Book 2; ROLLBACK reverted test update.

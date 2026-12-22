@@ -1,0 +1,5 @@
+order_id | order_date | customer_id | customer_name | customer_city | product_id | product_name        | unit_price | quantity
+---------+------------+-------------+---------------+---------------+------------+---------------------+------------+---------
+1        | 2026-12-20 | 1           | D. Abhijay    | Bhilai        | 1          | Mechanical Keyboard | 3499.00    | 1
+1        | 2026-12-20 | 1           | D. Abhijay    | Bhilai        | 2          | Wireless Mouse      | 1299.00    | 2
+2        | 2026-12-21 | 2           | Ayush Singh   | Raipur        | 2          | Wireless Mouse      | 1299.00    | 1

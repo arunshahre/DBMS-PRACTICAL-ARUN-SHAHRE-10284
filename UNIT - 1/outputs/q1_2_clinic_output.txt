@@ -1,0 +1,4 @@
+appointment_id | patient      | doctor         | status    | amount | payment_status
+---------------+--------------+----------------+-----------+--------+---------------
+1              | Ravi Kumar   | Dr. Ananya Rao | Completed | 500.00 | Paid
+2              | Meera Sharma | Dr. Vikram Sen | Scheduled | 800.00 | Pending

@@ -1,0 +1,4 @@
+- 3 departments, 4 faculty, 8 students, 6 courses, 12 enrollments inserted.
+- ALTER TABLE succeeded (added Student.phone, widened Course.title to VARCHAR(160)).
+- UPDATE set D. Abhijay's CS301 grade to 'O'.
+- DELETE safely removed Rohan Das's EC301 enrollment.

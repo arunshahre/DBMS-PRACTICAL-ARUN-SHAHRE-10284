@@ -1,0 +1,3 @@
+Case 1 ERROR: insert or update on table "student_response" violates foreign key constraint
+Case 2 ERROR: new row for relation "student_response" violates check constraint "student_response_score_check"
+Case 3 ERROR: null value in column "student_id" of relation "student_response" violates not-null constraint

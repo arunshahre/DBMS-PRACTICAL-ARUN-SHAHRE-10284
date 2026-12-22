@@ -1,0 +1,4 @@
+account_id | holder      | balance
+-----------+-------------+---------
+101        | D. Abhijay  | 4500.00
+102        | Ayush Singh | 3500.00

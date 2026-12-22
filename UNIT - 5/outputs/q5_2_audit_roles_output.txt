@@ -1,0 +1,6 @@
+audit_id | product_id | operation | changed_by
+---------+------------+-----------+-----------
+1        | 1          | UPDATE    | postgres
+2        | 2          | DELETE    | postgres
+
+Roles created: db_admin_role, inventory_manager_role, read_only_auditor_role.

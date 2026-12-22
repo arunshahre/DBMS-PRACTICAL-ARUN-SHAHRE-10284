@@ -1,0 +1,4 @@
+roll_no     | full_name   | dept_name                                     | course_code | title                       | semester | grade
+------------+-------------+-----------------------------------------------+-------------+-----------------------------+----------+------
+RU-25-10435 | D. Abhijay  | Computer Science & Engineering (Data Science) | CS301       | Database Management Systems | Sem-3    | A+
+RU-25-10356 | Ayush Singh | Computer Science & Engineering (Data Science) | CS301       | Database Management Systems | Sem-3    | A

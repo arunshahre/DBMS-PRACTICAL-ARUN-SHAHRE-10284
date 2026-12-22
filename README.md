@@ -3,7 +3,7 @@
 - **Name:** ARUN SHAHRE
 - **Roll Number / ERP:** RU-25-10284
 - **Database Platform / Version:** PostgreSQL 16+ (`psql` / PL/pgSQL)
-- **Repository:** `DBMS-Practical-ARUN-SHAHRE-RU-25-10284`
+- **Repository:** `DBMS-Practical-ARUN-SHAHRE-10284`
 
 ## Attempted Practicals (2 per Unit — 10 Total)
 
